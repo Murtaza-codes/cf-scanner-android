@@ -8,7 +8,7 @@
 [![Language](https://img.shields.io/badge/Language-Kotlin-purple.svg?style=for-the-badge&logo=kotlin)](#)
 [![Maintained By](https://img.shields.io/badge/Maintained%20By-Murtaza--codes-blue.svg?style=for-the-badge&logo=github)](https://github.com/Murtaza-codes)
 
-**[🌐 murtaza.website](https://murtaza.website/)**
+**[🌐 murtaza.org](https://murtaza.org/)**
 
 <h3>
   <a href="#-english">🇬🇧 English</a> &bull;
@@ -143,6 +143,5 @@ Use responsibly and follow local laws and regulations.
 ---
 
 <div align="center">
-  Developed with love by <a href="https://github.com/Murtaza-codes">Murtaza Akbari</a><br/>
-  Website: <a href="https://murtaza.website/">murtaza.website</a>
+  Website: <a href="https://murtaza.org/">murtaza.org</a>
 </div>
